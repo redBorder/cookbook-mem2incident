@@ -12,6 +12,10 @@ action :add do
     auth_token = new_resource.auth_token
     redis_hosts = new_resource.redis_hosts
     redis_port = new_resource.redis_port
+    redis_sentinel_addrs = new_resource.redis_sentinel_addrs
+    redis_sentinel_port = new_resource.redis_sentinel_port
+    redis_sentinel_master = new_resource.redis_sentinel_master
+    redis_sentinel_password = new_resource.redis_sentinel_password
     redis_db = new_resource.redis_db
     redis_secrets = new_resource.redis_secrets
     redis_password = redis_secrets['pass'] unless redis_secrets.empty?
@@ -39,7 +43,7 @@ action :add do
       source 'config.yml.erb'
       owner user
       group user
-      mode '0644'
+      mode '0640'
       ignore_failure true
       cookbook 'mem2incident'
       variables(api_endpoint: api_endpoint,
@@ -48,6 +52,10 @@ action :add do
                 auth_token: auth_token,
                 redis_hosts: redis_hosts,
                 redis_port: redis_port,
+                redis_sentinel_addrs: redis_sentinel_addrs,
+                redis_sentinel_port: redis_sentinel_port,
+                redis_sentinel_master: redis_sentinel_master,
+                redis_sentinel_password: redis_sentinel_password,
                 redis_db: redis_db,
                 redis_password: redis_password)
       notifies :restart, 'service[redborder-mem2incident]', :delayed unless node['redborder']['leader_configuring']
