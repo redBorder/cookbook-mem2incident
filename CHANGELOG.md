@@ -1,6 +1,11 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 1.1.2
+
+  - David Vanhoucke
+    - [f977dc4] add redis sentinel functionality
+
 ## 1.1.1
 
   - manegron
