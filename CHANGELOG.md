@@ -1,6 +1,15 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [d7b4ac6] Merge pull request #14 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [d7b4ac6] Merge pull request #14 from redBorder/improvement/#27292_remove_consul
+    - [972497b] Merge with development
+    - [40d9c20] Remove consul dependencies
+
 ## 1.1.2
 
   - David Vanhoucke
