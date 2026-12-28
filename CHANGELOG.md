@@ -1,6 +1,13 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [deac95c] Merge pull request #17 from redBorder/feature/sbom
+  - manegron
+    - [deac95c] Generate the SBOM and the vulnerability report of each release
+
 ## 2.0.0
 
   - Miguel Negrón
