@@ -1,6 +1,13 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 2.0.3
+
+  - Miguel Negrón
+    - [5a8d605] Merge pull request #22 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [76f3eb6] Update the pinned actions to their Node 24 versions
+
 ## 2.0.2
 
   - Miguel Negrón
