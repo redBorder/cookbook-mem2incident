@@ -1,6 +1,13 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 2.0.4
+
+  - Miguel Negrón
+    - [fcd90a9] Merge pull request #23 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [b5cc421] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.0.3
 
   - Miguel Negrón
