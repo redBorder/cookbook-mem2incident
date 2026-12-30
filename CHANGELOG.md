@@ -1,6 +1,13 @@
 cookbook-mem2incident CHANGELOG
 ===============
 
+## 2.0.2
+
+  - Miguel Negrón
+    - [685253b] Merge pull request #18 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [52e000a] Pin the CI tools and restrict the workflow token
+
 ## 2.0.1
 
   - Miguel Negrón
